@@ -1,0 +1,16 @@
+id,produit,categorie,quantite,prix_unitaire,date
+1,Laptop,Informatique,2,7500,2026-01-10
+2,Souris,Accessoires,10,120,2026-01-11
+3,Clavier,Accessoires,5,250,2026-01-12
+4,Laptop,Informatique,1,7500,2026-01-13
+5,Ecran,Informatique,3,1800,2026-01-14
+6,Souris,Accessoires,15,120,2026-01-15
+7,Clavier,Accessoires,8,250,2026-01-16
+8,Ecran,Informatique,2,1800,2026-01-17
+9,Laptop,Informatique,3,7500,2026-01-18
+10,Souris,Accessoires,20,120,2026-01-19
+11,Clavier,Accessoires,4,250,2026-01-20
+12,Ecran,Informatique,5,1800,2026-01-21
+13,Laptop,Informatique,1,7500,2026-01-22
+14,Souris,Accessoires,12,120,2026-01-23
+15,Clavier,Accessoires,6,250,2026-01-24

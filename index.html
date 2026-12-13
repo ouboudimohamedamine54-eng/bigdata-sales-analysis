@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <title>Sales Analytics | Big Data</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="brand">
+            <span class="brand-icon">BD</span>
+            <span>Sales Analytics</span>
+        </div>
+        <div class="nav-links">
+            <a href="#accueil">Accueil</a>
+            <a href="#statistiques">Statistiques</a>
+            <a href="#analyses">Analyses</a>
+            <a href="#technologies">Technologies</a>
+        </div>
+    </nav>
+
+    <header id="accueil">
+        <div class="header-content">
+            <span class="eyebrow">BIG DATA PROJECT</span>
+            <h1>Analyse Big Data des ventes</h1>
+            <p>Tableau de bord analytique avec Hadoop et MapReduce</p>
+            <a href="#statistiques" class="header-button">Voir les statistiques</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="statistiques">
+            <div class="section-heading">
+                <span class="eyebrow">APERÇU GLOBAL</span>
+                <h2>Indicateurs clés</h2>
+                <p>Résumé des performances commerciales</p>
+            </div>
+
+            <div class="stats">
+                <div class="card">
+                    <h3>Chiffre d'affaires total</h3>
+                    <p>83 090 DH</p>
+                </div>
+                <div class="card">
+                    <h3>Nombre de ventes</h3>
+                    <p>15</p>
+                </div>
+                <div class="card">
+                    <h3>Quantité vendue</h3>
+                    <p>97</p>
+                </div>
+                <div class="card">
+                    <h3>Produit le plus vendu</h3>
+                    <p>Souris</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="analyses">
+            <div class="section-heading">
+                <span class="eyebrow">DATA ANALYTICS</span>
+                <h2>Analyses des ventes</h2>
+                <p>Visualisation des résultats calculés par Hadoop MapReduce</p>
+            </div>
+
+            <div class="charts">
+                <div class="panel">
+                    <h2>Chiffre d'affaires par produit</h2>
+                    <canvas id="productChart"></canvas>
+                </div>
+
+                <div class="panel">
+                    <h2>Chiffre d'affaires par catégorie</h2>
+                    <canvas id="categoryChart"></canvas>
+                </div>
+
+                <div class="panel">
+                    <h2>Quantité vendue par produit</h2>
+                    <canvas id="quantityChart"></canvas>
+                </div>
+
+                <div class="panel">
+                    <h2>Chiffre d'affaires par date</h2>
+                    <canvas id="dateChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="technologies" class="panel technologies">
+            <div class="section-heading">
+                <span class="eyebrow">ENVIRONNEMENT TECHNIQUE</span>
+                <h2>Technologies utilisées</h2>
+                <p>Outils utilisés pour le traitement et la visualisation des données</p>
+            </div>
+            <div class="tech-list">
+                <span>Hadoop</span>
+                <span>HDFS</span>
+                <span>MapReduce</span>
+                <span>Python</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Chart.js</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projet Big Data - Analyse des ventes d'un magasin</p>
+        <p>Traitement distribué avec Hadoop et MapReduce</p>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
